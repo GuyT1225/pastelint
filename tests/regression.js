@@ -2754,6 +2754,9 @@ function testLineBreaksArticlePublication() {
   );
   assert.deepStrictEqual(executableScripts, [
     "js/analytics-loader.js",
+    "js/analytics-event-dispatcher.js",
+    "js/analytics-operation-instrumentation.js",
+    "js/analytics-browser-bootstrap.js",
     "js/themes.js",
     "journal-share.js",
     "js/editorial-components.js"
