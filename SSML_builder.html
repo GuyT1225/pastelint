@@ -62,6 +62,16 @@
         </p>
       </div>
 
+      <section class="section ssml-workflow-guide" aria-labelledby="ssml-workflow-guide-title">
+        <h2 id="ssml-workflow-guide-title">How to prepare an IVR or text-to-speech script</h2>
+        <ol>
+          <li>Paste the reviewed script into Raw Input. Choose a section title, navigation footer, and preview mode as needed.</li>
+          <li>Use Clean + Generate SSML to prepare speech markup. Review the cleaned wording and the generated SSML before copying either output.</li>
+          <li>For long scripts, use Auto Chunk and inspect each section before exporting. Chunking aims to keep catalog entries together, but it does not verify the final speech audio.</li>
+        </ol>
+        <p>Browser speech preview is a proofreading aid, not an Amazon Polly render. PasteLint does not publish audio or confirm that a downstream IVR or TTS platform has accepted the script. Test the approved SSML in its destination platform before release.</p>
+      </section>
+
       <div class="section ssml-config-section">
         <div class="ssml-field-group">
           <label for="sectionTitle">Section Title</label>
