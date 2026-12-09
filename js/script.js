@@ -963,7 +963,8 @@ function normalizeCleanResult(result) {
 function postProcessCleanResult(raw, result, reviewMode = "paragraph", cleanMode = "standard") {
   const before = result.text;
   const shouldPreserveStructure =
-    document.body.classList.contains("hidden-characters-page");
+    document.body.classList.contains("hidden-characters-page") ||
+    document.body.classList.contains("tts-cleanup-page");
   const after =
     cleanMode === "pdf" && reviewMode === "paragraph"
       ? normalizePdfPasteSpacing(before)
