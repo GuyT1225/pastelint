@@ -2299,8 +2299,9 @@ function testEditorialComponentsFoundation() {
   assert.ok(fixtureHtml.includes('data-demo-field="changed"'));
   assert.ok(fixtureHtml.includes('data-demo-field="intentionally-unchanged"'));
   assert.ok(fixtureHtml.includes('data-demo-field="limitation"'));
-  assert.ok(fixtureHtml.includes(demo.fixture.input));
-  assert.ok(fixtureHtml.includes(demo.fixture.output));
+  const normalizedFixtureHtml = fixtureHtml.replace(/\r\n/g, "\n");
+  assert.ok(normalizedFixtureHtml.includes(demo.fixture.input));
+  assert.ok(normalizedFixtureHtml.includes(demo.fixture.output));
 
   const directnessHtml = fs.readFileSync(
     path.join(ROOT, "journal-engine-room-directness-without-false-certainty.html"),
@@ -2398,7 +2399,7 @@ function testEditorialComponentsFoundation() {
     ];
     driftCases.forEach(([name, mutate], index) => {
       const htmlFile = path.join(tempRoot, `drift-${index}.html`);
-      fs.writeFileSync(htmlFile, mutate(fixtureHtml));
+      fs.writeFileSync(htmlFile, mutate(normalizedFixtureHtml));
       const candidate = JSON.parse(JSON.stringify(verifiedBase));
       candidate.demonstrations[0].destinations = [{
         surface: "documentation",
@@ -2753,6 +2754,9 @@ function testLineBreaksArticlePublication() {
   );
   assert.deepStrictEqual(executableScripts, [
     "js/analytics-loader.js",
+    "js/analytics-event-dispatcher.js",
+    "js/analytics-operation-instrumentation.js",
+    "js/analytics-browser-bootstrap.js",
     "js/themes.js",
     "journal-share.js",
     "js/editorial-components.js"
