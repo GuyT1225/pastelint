@@ -124,7 +124,7 @@ test("production browser entry and analytics loader stay inactive",()=>{
   const loader=fs.readFileSync(path.join(root,"js","analytics-loader.js"),"utf8");
   assert.match(bootstrap,/enabled: false/);
   assert.match(bootstrap,/emitPageView: false/);
-  assert.match(bootstrap,/\n    null,\n/);
+  assert.match(bootstrap,/\r?\n    null,\r?\n/);
   assert.match(loader,/Usage analytics paused/);
   for(const source of [bootstrap,loader]){
     assert.doesNotMatch(source,/analytics-production-transport-candidate\.js/);
