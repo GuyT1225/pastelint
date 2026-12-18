@@ -64,9 +64,27 @@
       PasteLint is hosted on GitHub Pages. Hosting providers may receive basic technical information such as IP address, browser type, device information, referring pages and request logs as part of normal web delivery. Some pages also request fonts from Google Fonts. External links and third-party services are governed by their own privacy practices.
     </p>
 
-    <h3>Analytics</h3>
+    <h3 id="analytics-preferences">Analytics and your preferences</h3>
     <p>
-      Website usage analytics are currently paused. The legacy analytics script has been disabled while a replacement is being tested. The site's analytics loader does not send usage events. Existing analytics preferences remain in browser storage. PasteLint will update this policy before enabling replacement analytics.
+      <strong>Usage analytics are currently paused.</strong> PasteLint is testing a replacement and is not sending usage events from this public website. The existing analytics preference is saved in your browser and will be respected if collection is separately approved and activated.
+    </p>
+    <p>
+      The proposed replacement would record only an approved event type (page view, tool start, tool completion, or output copy), an approved PasteLint page path, and a server-generated time. It would not receive the text you enter or the output you generate, account IDs, cookies, or a persistent visitor identifier. These are planned limits, not a claim that live collection is enabled. Cloudflare, as the request-processing service, necessarily processes network information such as IP addresses and may hold operational request records under its own infrastructure policies.
+    </p>
+    <h4>Analytics preference for this browser</h4>
+    <p>
+      If analytics are later enabled, this design uses an <strong>opt-out</strong> preference: browsers without a saved exclusion would be included. Your choice is stored locally in this browser, not in an account, and may differ across browsers or devices. It can be cleared by removing your browser's site data.
+    </p>
+    <p id="analytics-preference-status" role="status" aria-live="polite">
+      Current analytics preference: unavailable. Usage analytics remain paused.
+    </p>
+    <p>
+      <a href="privacy.html?analytics=exclude#analytics-preferences">Exclude this browser from analytics</a>
+      <span aria-hidden="true"> | </span>
+      <a href="privacy.html?analytics=include#analytics-preferences">Allow analytics for this browser</a>
+    </p>
+    <p>
+      These links only change this browser's saved preference. They do not activate analytics or send an analytics event. If browser storage is unavailable, collection is designed to remain blocked.
     </p>
 
     <h3>Speech preview</h3>
@@ -115,5 +133,6 @@
 </footer>
 
 <script src="js/themes.js"></script>
+<script defer src="js/analytics-preference-status.js"></script>
 </body>
 </html>
