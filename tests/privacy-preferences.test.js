@@ -34,7 +34,7 @@ function runPreference(url, initial = {}, options = {}) {
       location.href = new URL(route, location.href).href;
     }
   };
-  const display = { textContent: "" };
+  const display = { textContent: "", dataset: {} };
   const document = { getElementById(id) { return id === "analytics-preference-status" ? display : null; } };
   let requests = 0;
   const window = {
@@ -55,6 +55,9 @@ test("privacy page offers named, discoverable analytics choices while collection
   assert.match(privacy, /opt-out/);
   assert.match(privacy, /Cloudflare/);
   assert.match(privacy, /js\/analytics-preference-status\.js/);
+  assert.match(privacy, /css\/privacy-analytics-preferences\.css/);
+  assert.match(privacy, /class="analytics-choice-panel"/);
+  assert.match(privacy, /class="analytics-choice-action"/);
   assert.ok(privacy.indexOf("js/analytics-loader.js") < privacy.indexOf("js/analytics-preference-status.js"));
 });
 
@@ -63,7 +66,8 @@ test("exclude link saves exclusion, removes URL control and reports the resolved
   assert.equal(x.data.pastelint_internal_analytics, "excluded");
   assert.equal(x.window.PasteLintAnalyticsPreferenceDecision.state, "excluded");
   assert.equal(x.location.href, "https://guyt1225.github.io/pastelint/privacy.html#analytics-preferences");
-  assert.match(x.display.textContent, /excluded for this browser/);
+  assert.match(x.display.textContent, /✓ Current analytics preference: excluded for this browser/);
+  assert.equal(x.display.dataset.preference, "excluded");
   assert.equal(x.requests, 0);
 });
 
@@ -72,6 +76,7 @@ test("include link removes existing exclusion without initiating collection", ()
   assert.equal(x.data.pastelint_internal_analytics, undefined);
   assert.equal(x.window.PasteLintAnalyticsPreferenceDecision.state, "included");
   assert.match(x.display.textContent, /included for this browser if analytics are activated/);
+  assert.equal(x.display.dataset.preference, "included");
   assert.equal(x.requests, 0);
 });
 
@@ -87,6 +92,7 @@ test("storage failure displays blocked and never initiates collection", () => {
   const x = runPreference("https://guyt1225.github.io/pastelint/privacy.html?analytics=exclude", {}, {storageFails:true});
   assert.equal(x.window.PasteLintAnalyticsPreferenceDecision.state, "blocked");
   assert.match(x.display.textContent, /blocked or unavailable/);
+  assert.equal(x.display.dataset.preference, "blocked");
   assert.equal(x.requests, 0);
 });
 
