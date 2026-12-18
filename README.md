@@ -4,7 +4,15 @@ PasteLint is a browser-first text preparation suite for copied, drafted, generat
 
 It helps people clean structural noise, revise wording through bounded editorial rules, and prepare reviewed text for its next destination—without uploading the text to a processing service.
 
-[Open PasteLint](https://guyt1225.github.io/pastelint/) · [Read the Journal](text-preparation-journal.html) · [Subscribe by RSS](journal.xml) · [Report an edge case](contact.html)
+[Open PasteLint](https://guyt1225.github.io/pastelint/) · [About the creator](about.html) · [Read the Journal](text-preparation-journal.html) · [Subscribe by RSS](journal.xml) · [Report an edge case](contact.html)
+
+## About the creator and AI-assisted development
+
+PasteLint is an independent project by Guy Teichman, whose professional background includes technical implementation, system integration, troubleshooting, and working with business requirements. It is both a working text-preparation toolkit and a record of practical, AI-assisted development.
+
+AI helps with research, implementation alternatives, tests, and review. Product requirements, technical decisions, validation, and release approval remain human responsibilities. PasteLint's public tools themselves run in the browser without model API calls.
+
+[Read more about the creator and approach](about.html).
 
 ## Why PasteLint exists
 
