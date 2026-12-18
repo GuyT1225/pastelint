@@ -9,6 +9,7 @@
 <link rel="canonical" href="https://guyt1225.github.io/pastelint/privacy.html" />
 
 <link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/privacy-analytics-preferences.css">
   <script defer src="js/analytics-loader.js"></script>
   <script defer src="js/analytics-event-dispatcher.js"></script>
   <script defer src="js/analytics-operation-instrumentation.js"></script>
@@ -75,14 +76,15 @@
     <p>
       If analytics are later enabled, this design uses an <strong>opt-out</strong> preference: browsers without a saved exclusion would be included. Your choice is stored locally in this browser, not in an account, and may differ across browsers or devices. It can be cleared by removing your browser's site data.
     </p>
-    <p id="analytics-preference-status" role="status" aria-live="polite">
-      Current analytics preference: unavailable. Usage analytics remain paused.
-    </p>
-    <p>
-      <a href="privacy.html?analytics=exclude#analytics-preferences">Exclude this browser from analytics</a>
-      <span aria-hidden="true"> | </span>
-      <a href="privacy.html?analytics=include#analytics-preferences">Allow analytics for this browser</a>
-    </p>
+    <div class="analytics-choice-panel" aria-label="Analytics preference settings">
+      <p id="analytics-preference-status" class="analytics-choice-status" role="status" aria-live="polite" data-preference="unknown">
+        Current analytics preference: unavailable. Usage analytics remain paused.
+      </p>
+      <div class="analytics-choice-actions">
+        <a class="analytics-choice-action" href="privacy.html?analytics=exclude#analytics-preferences">Exclude this browser from analytics</a>
+        <a class="analytics-choice-action" href="privacy.html?analytics=include#analytics-preferences">Allow analytics for this browser</a>
+      </div>
+    </div>
     <p>
       These links only change this browser's saved preference. They do not activate analytics or send an analytics event. If browser storage is unavailable, collection is designed to remain blocked.
     </p>
