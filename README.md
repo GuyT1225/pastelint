@@ -89,6 +89,8 @@ Its departments have distinct roles:
 
 The Journal is available as an [RSS feed](journal.xml). Published records are also checked against the repository manifest, metadata, analytics declarations, sitemap, and publication validator.
 
+[Behind the Build](behind-the-build.html) includes a research notebook for active questions. Maintain its entries through the [research notebook contract](docs/behind-the-build-research.md); this is distinct from verified Journal influence records.
+
 ## Privacy and trust
 
 PasteLint's current tools run in the browser with client-side JavaScript.

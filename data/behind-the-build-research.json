@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "interpretable-context-methodology",
+      "title": "Interpretable Context Methodology",
+      "topic": "Architecture",
+      "added": "2026-12-22",
+      "updated": "2026-12-22",
+      "status": "exploring",
+      "featured": true,
+      "sourceType": "Research paper",
+      "attribution": "Jake Van Clief and David McDermott",
+      "sourceSummary": "Staged folders, contextual instructions and local scripts can coordinate agentic work.",
+      "question": "Could this discipline make PasteLint's development and knowledge workflows easier to inspect and maintain?",
+      "sources": [
+        { "label": "Read the paper", "url": "https://arxiv.org/abs/2603.16021" }
+      ]
+    },
+    {
+      "id": "ai-change-management",
+      "title": "Change management in the age of AI",
+      "topic": "Professional practice",
+      "added": "2026-12-22",
+      "updated": "2026-12-22",
+      "status": "exploring",
+      "featured": true,
+      "sourceType": "Practitioner article",
+      "attribution": "Devin Stoker, ClickUp",
+      "sourceSummary": "Stoker, who led ClickUp’s Solutions Center of Excellence, describes an AI Transformation Matrix, incremental adoption, feedback and operational champions.",
+      "question": "How could organized context and explicit review checkpoints support repeatable development?",
+      "sources": [
+        { "label": "Read the article", "url": "https://clickup.com/blog/ai-change-management-with-clickup/" }
+      ]
+    },
+    {
+      "id": "modular-decomposition",
+      "title": "What should a module hide?",
+      "topic": "Software design",
+      "added": "2026-12-22",
+      "updated": "2026-12-22",
+      "status": "exploring",
+      "featured": true,
+      "sourceType": "Research paper",
+      "attribution": "David Parnas",
+      "sourceSummary": "Parnas's work on modular decomposition considers which decisions should be isolated and what other parts of a system need to know.",
+      "question": "Which implementation decisions should remain contained rather than leaking into other stages of PasteLint's workflow?",
+      "sources": [
+        { "label": "Publication record", "url": "https://experts.mcmaster.ca/scholarly-works/2169027" },
+        { "label": "Read the paper", "url": "https://www.cs.lafayette.edu/~gexia/cs301/resources/parnas.html" }
+      ]
+    },
+    {
+      "id": "augmenting-human-intellect",
+      "title": "Human intellect and its tools",
+      "topic": "Human-computer interaction",
+      "added": "2026-12-22",
+      "updated": "2026-12-22",
+      "status": "exploring",
+      "featured": false,
+      "sourceType": "Research report",
+      "attribution": "Douglas Engelbart",
+      "sourceSummary": "Engelbart's 1962 framework offers a broader lens on human capability and the tools that augment it.",
+      "question": "What should AI augment, and which decisions should remain human?",
+      "sources": [
+        { "label": "Read the framework", "url": "https://www.dougengelbart.org/content/view/138/" }
+      ]
+    }
+  ]
+}

@@ -37,6 +37,11 @@ fetch external sites or validate non-HTML fragment anchors. Before publishing a
 navigation change, also confirm the public pages, external references, and
 desktop/mobile navigation in a browser when available.
 
+## Currently Exploring
+
+Run `node scripts/render-btb-research.mjs --check` (also covered by `node --test`).
+The [research notebook contract](docs/behind-the-build-research.md) explains how to add, feature, revisit and archive entries. Review source relevance and claim boundaries manually.
+
 ## Counters
 
 - [ ] Input chars update live
