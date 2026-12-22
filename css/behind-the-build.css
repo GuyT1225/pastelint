@@ -1,0 +1,104 @@
+/* Editorial overview; all component rules are scoped to Behind the Build.
+   Uses the existing site tokens, header, footer, and theme switcher. */
+.btb-page {
+  width: min(100% - 3rem, var(--page-width));
+  margin-inline: auto;
+}
+.btb-surface .site-header {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+.btb-surface .tool-nav { flex-wrap: wrap; justify-content: center; }
+.btb-page :is(h1,h2,h3,p,figure) { margin: 0; }
+.btb-page :is(h1,h2) {
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+.btb-page h3 { font-size: 1.1rem; line-height: 1.4; }
+.btb-page p { max-width: 68ch; }
+.btb-page :is(a,button):focus-visible, .btb-skip:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 4px;
+}
+.btb-hero {
+  display: grid;
+  grid-template-columns: minmax(0,1.55fr) minmax(0,0.95fr);
+  gap: clamp(1.5rem,5vw,3.75rem);
+  align-items: center;
+  padding: clamp(2.5rem,5vw,4rem) 0 2.5rem;
+}
+.btb-label {
+  font-size: .76rem; letter-spacing: .075em; text-transform: uppercase;
+  color: var(--muted); font-weight: 750;
+}
+.btb-hero h1 { font-size: clamp(3.25rem,7.7vw,6.75rem); margin: .75rem 0 1rem; }
+.btb-hero .btb-lead { font-size: clamp(1.05rem,2vw,1.3rem); line-height: 1.55; margin-bottom: 1.25rem; }
+.btb-hero .btb-byline { font-size: .86rem; color: var(--muted); margin-bottom: 1.5rem; }
+.btb-actions { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+.btb-primary {
+  background: var(--accent); color: var(--accent-text); padding: .7rem 1.1rem;
+  border-radius: var(--radius-sm); text-decoration: none; font-size: .93rem; font-weight: 750;
+}
+.btb-primary:hover { color: var(--accent-text); background: var(--accent-hover); }
+.btb-secondary { font-size: .93rem; font-weight: 650; }
+.btb-specimen { border: 1px solid var(--border); background: var(--panel); padding: 1.5rem; min-width: 0; }
+.btb-specimen figcaption { font-size: .76rem; color: var(--muted); margin-top: 1rem; }
+.btb-example { font: 1rem/1.7 var(--font-mono); padding: .7rem 0; overflow-wrap: anywhere; }
+.btb-example mark { background: var(--accent-soft); color: var(--text); }
+.btb-result { border-top: 1px solid var(--border); padding-top: 1rem; }
+.btb-tool-strip { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border-block: 1px solid var(--border); }
+.btb-tool { display: block; color: var(--text); text-decoration: none; padding: 1.25rem 1.3rem 1.25rem 0; }
+.btb-tool + .btb-tool { border-left: 1px solid var(--border); padding-left: 1.3rem; }
+.btb-tool h3 { margin: .2rem 0 .4rem; }
+.btb-tool p { color: var(--muted); font-size: .88rem; }
+.btb-tool:hover h3 { text-decoration: underline; }
+.btb-section { padding: clamp(2.3rem,4vw,3.5rem) 0; border-bottom: 1px solid var(--border); }
+.btb-section-head { display: grid; grid-template-columns: 1fr 1.03fr; gap: 2.5rem; align-items: start; margin-bottom: 1.9rem; }
+.btb-section h2 { font-size: clamp(2.05rem,4vw,3.3rem); }
+.btb-section-head p { color: var(--muted); }
+.btb-section-date { margin-top: .5rem !important; }
+.btb-research { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 1.5rem; }
+.btb-research article { border-top: 3px solid var(--border); display: flex; flex-direction: column; gap: .65rem; padding-top: .95rem; min-width: 0; }
+.btb-research article:first-child { border-color: var(--accent); }
+.btb-research h3 { font-size: 1.25rem; letter-spacing: -.02em; }
+.btb-research p, .btb-research-more p { font-size: .94rem; color: var(--muted); }
+.btb-source { font-size: .85rem; font-weight: 650; margin-top: auto; }
+.btb-research .btb-state, .btb-research-more .btb-state { font-size: .75rem; color: var(--muted); }
+.btb-state::before { content: ""; width: 7px; height: 7px; display: inline-block; border: 1px solid var(--accent); border-radius: 50%; margin-right: 6px; }
+.btb-research-more { margin-top: 1.6rem; padding-top: 1rem; border-top: 1px solid var(--border); display: grid; gap: .5rem; }
+.btb-two { display: grid; grid-template-columns: 1fr 1fr; gap: 2.25rem; }
+.btb-story h3 { margin-bottom: .55rem; }
+.btb-story p { color: var(--muted); }
+.btb-reference-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 2rem; }
+.btb-reference { border-top: 1px solid var(--border); padding: 1rem 0 1.15rem; }
+.btb-reference p { font-size: .9rem; color: var(--muted); margin-top: .35rem; }
+.btb-reference .btb-author { font-size: .8rem; }
+.btb-page .btb-footlink { margin-top: 1.25rem; font-size: .91rem; font-weight: 650; }
+.btb-proof { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.5rem; }
+.btb-proof article { border-top: 1px solid var(--border); padding: .95rem 0; }
+.btb-proof h3 { margin-bottom: .5rem; }
+.btb-proof p { font-size: .94rem; color: var(--muted); }
+.btb-proof a { display: inline-block; margin-top: .75rem; font-size: .88rem; }
+.btb-skip { position: absolute; left: -10000px; }
+.btb-skip:focus { position: fixed; left: 12px; top: 12px; color: var(--text); background: var(--panel); padding: 10px; z-index: 10; }
+@media (max-width: 850px) {
+  .btb-surface .site-header { grid-template-columns: 1fr; justify-items: start; }
+  .btb-surface .tool-nav { justify-content: flex-start; justify-self: start; }
+  .btb-surface .theme-switcher { justify-self: start; }
+  .btb-hero { grid-template-columns: 1fr; gap: 1.75rem; }
+  .btb-specimen { max-width: 38rem; }
+  .btb-research { grid-template-columns: 1fr 1fr; }
+  .btb-research article:first-child { grid-column: 1/-1; }
+  .btb-section-head { grid-template-columns: 1fr; gap: .75rem; }
+  .btb-proof { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 540px) {
+  .btb-page { width: calc(100% - 2rem); }
+  .btb-hero h1 { font-size: clamp(2.9rem,13vw,3.5rem); }
+  .btb-tool-strip, .btb-research, .btb-two, .btb-reference-grid, .btb-proof { grid-template-columns: 1fr; }
+  .btb-tool + .btb-tool { border-left: 0; border-top: 1px solid var(--border); padding-left: 0; }
+  .btb-research article:first-child { grid-column: auto; }
+  .btb-specimen { padding: 1.1rem; }
+}
