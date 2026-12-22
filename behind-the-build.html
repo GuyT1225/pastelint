@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Behind the Build | PasteLint</title>
+  <meta name="description" content="Explore the design principles, development process, quality checks and current research behind PasteLint, a browser-based text preparation toolkit.">
+  <link rel="canonical" href="https://guyt1225.github.io/pastelint/behind-the-build.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Behind the Build | PasteLint">
+  <meta property="og:description" content="The design decisions, development process and current research behind PasteLint.">
+  <meta property="og:url" content="https://guyt1225.github.io/pastelint/behind-the-build.html">
+  <meta property="og:site_name" content="PasteLint">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Newsreader:opsz,wght@6..72,500;6..72,600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/behind-the-build.css">
+  <script defer src="js/themes.js"></script>
+</head>
+<body class="btb-surface">
+  <a class="btb-skip" href="#main">Skip to content</a>
+<header class="site-header">
+    <a class="brand-link" href="index.html">PasteLint</a>
+    <nav class="tool-nav" aria-label="Main navigation">
+      <a href="index.html">Clean</a>
+      <a href="second-draft.html">SecondDraft</a>
+      <a href="SSML_builder.html">SSML Builder</a>
+      <a href="text-preparation-journal.html">Journal</a>
+      <a href="behind-the-build.html" aria-current="page">Behind the Build</a>
+      <a href="about.html">About</a>
+    </nav>
+    <nav class="theme-switcher" aria-label="Theme selector">
+      <button class="theme-btn active" type="button" data-theme-choice="light">Light</button>
+      <button class="theme-btn" type="button" data-theme-choice="dark">Dark</button>
+      <button class="theme-btn" type="button" data-theme-choice="terminal">Terminal</button>
+    </nav>
+  </header>
+<main id="main" class="btb-page">
+<section class="btb-hero" aria-labelledby="title">
+<div><p class="btb-label">An independent project in text preparation</p>
+<h1 id="title">Behind<br>the Build.</h1>
+<p class="btb-lead">PasteLint is a set of browser-based tools for preparing text. Behind the Build records the decisions, experiments and ideas that shape how those tools work.</p>
+<p class="btb-byline">Communications technology · Editorial design · AI-assisted development</p>
+<div class="btb-actions"><a class="btb-primary" href="index.html">Open PasteLint Clean →</a><a class="btb-secondary" href="#exploring">See current research</a></div></div>
+<figure class="btb-specimen"><span class="btb-label">Copied text</span><div class="btb-example">The library is open<br><mark>from &nbsp;&nbsp;9 am</mark> to 5 pm.</div>
+<div class="btb-result"><span class="btb-label">Illustrative result</span><div class="btb-example">The library is open from 9 am to 5 pm.</div></div><figcaption>Concept Illustration · Does not execute PasteLint. A spacing and line-break repair can leave the information unchanged.</figcaption></figure>
+</section>
+<nav class="btb-tool-strip" aria-label="Explore the tools">
+<a class="btb-tool" href="index.html"><span class="btb-label">Clean</span><h3>Fix the paste →</h3>
+<p>Repair formatting and inspect what changed.</p></a>
+<a class="btb-tool" href="second-draft.html"><span class="btb-label">Revise</span><h3>Refine the wording →</h3>
+<p>Choose bounded editorial changes and review the result.</p></a>
+<a class="btb-tool" href="SSML_builder.html"><span class="btb-label">Prepare</span><h3>Make text speech-ready →</h3>
+<p>Review, structure and export SSML for its next destination.</p></a>
+</nav>
+<section id="exploring" class="btb-section" aria-labelledby="explore-title">
+<div class="btb-section-head"><div><h2 id="explore-title">Currently Exploring.</h2>
+<p class="btb-label btb-section-date"><time datetime="2026-12-22">December 2026</time></p></div>
+<p>A notebook of active reading and experiments. These are directions of inquiry, not claims about the architecture currently running PasteLint.</p></div>
+<div class="btb-research">
+<article><p class="btb-state"><time datetime="2026-12-22">Dec 2026</time> · Exploring · Architecture</p>
+<h3>Interpretable Context Methodology</h3>
+<p>Jake Van Clief and David McDermott explore how staged folders, contextual instructions and local scripts can coordinate agentic work. The open question is how this discipline could make development and knowledge workflows easier to inspect and maintain.</p>
+<a class="btb-source" href="https://arxiv.org/abs/2603.16021">Read the paper ↗</a></article>
+<article><p class="btb-state"><time datetime="2026-12-22">Dec 2026</time> · Exploring · Professional practice</p>
+<h3>Domain experts and AI agents</h3>
+<p>Devin Stoker's Help Center example raises an interesting question: how can specialists delegate the discovery and drafting of updates while keeping editorial approval with people?</p>
+<a class="btb-source" href="https://www.linkedin.com/posts/stokerdevin_on-paper-the-math-for-our-help-center-team-activity-7435480321397125121-Q2mV">See the workflow ↗</a></article>
+<article><p class="btb-state"><time datetime="2026-12-22">Dec 2026</time> · Exploring · Software design</p>
+<h3>What should a module hide?</h3>
+<p>David Parnas's work on modular decomposition invites a closer look at which decisions should be isolated, and what other parts of a system really need to know.</p>
+<a class="btb-source" href="https://experts.mcmaster.ca/scholarly-works/2169027">Read the reference ↗</a></article>
+</div>
+<article class="btb-research-more"><p class="btb-state"><time datetime="2026-12-22">Dec 2026</time> · Exploring · Human-computer interaction</p>
+<h3>Human intellect and its tools</h3>
+<p>Douglas Engelbart's 1962 framework offers a broader lens on human capability and tools. It is a useful research companion to the question of what AI should augment and what decisions should remain human.</p>
+<a class="btb-source" href="https://www.dougengelbart.org/content/view/138/">Read the framework ↗</a></article>
+</section>
+<section class="btb-section" aria-labelledby="origin-title">
+<div class="btb-section-head"><h2 id="origin-title">It started with text that wouldn't travel well.</h2>
+<p>The project grew out of practical communications technology and implementation work. Words that appear ready in one system can break when they reach another.</p></div>
+<div class="btb-two"><article class="btb-story"><h3>Separate the jobs.</h3>
+<p>Mechanical cleanup, editorial revision and destination-specific preparation are different tasks. PasteLint gives each its own stage so a formatting repair does not quietly become a rewrite.</p></article>
+<article class="btb-story"><h3>Make the result reviewable.</h3>
+<p>The user should be able to inspect what changed and make the final decision. Preserving a statement, its uncertainty and its structure can matter more than making it sound smoother.</p></article></div>
+<p class="btb-footlink"><a href="text-readiness-framework.html">Explore the Text Readiness Framework →</a></p>
+</section>
+<section class="btb-section" aria-labelledby="foundations-title">
+<div class="btb-section-head"><h2 id="foundations-title">Foundations &amp; Influences.</h2>
+<p>References with a documented connection to the product's design or behavior. The Journal maintains the fuller record.</p></div>
+<div class="btb-reference-grid">
+<article class="btb-reference"><h3><a href="https://papress.com/products/thinking-with-type-3-edition">Thinking with Type</a></h3>
+<p class="btb-author">Ellen Lupton · Typography</p>
+<p>Typography and editorial hierarchy.</p></article>
+<article class="btb-reference"><h3><a href="https://niggli.ch/products/rastersysteme-fur-die-visuelle-gestaltung">Grid Systems in Graphic Design</a></h3>
+<p class="btb-author">Josef Müller-Brockmann · Visual systems</p>
+<p>Alignment and visual systems.</p></article>
+<article class="btb-reference"><h3><a href="https://www.nngroup.com/articles/ten-usability-heuristics/">10 Usability Heuristics</a></h3>
+<p class="btb-author">Jakob Nielsen · Interaction design</p>
+<p>Feedback, user control and interaction design.</p></article>
+<article class="btb-reference"><h3><a href="https://docs.aws.amazon.com/polly/latest/dg/limits.html">Amazon Polly Documentation</a></h3>
+<p class="btb-author">Amazon Web Services · Destination constraints</p>
+<p>Speech synthesis limits and destination constraints.</p></article>
+</div>
+<p class="btb-footlink"><a href="text-preparation-journal.html#journal-influences-title">References &amp; Influences in the Journal →</a></p>
+</section>
+<section class="btb-section" aria-labelledby="proof-title">
+<div class="btb-section-head"><h2 id="proof-title">How the work is built.</h2>
+<p>AI assists with research, implementation options, tests and review. Requirements, technical decisions and release approval remain human responsibilities.</p></div>
+<div class="btb-proof">
+<article><h3>Rules and boundaries</h3>
+<p>Define what each stage may change, what it must preserve and what requires a visible choice.</p>
+<a href="https://github.com/GuyT1225/pastelint/blob/main/docs/editorial-constitution.md">Editorial Constitution →</a></article>
+<article><h3>Test, then explain</h3>
+<p>Use reproducible checks and documented safeguards to make claims about observed behavior, not universal guarantees.</p>
+<a href="https://github.com/GuyT1225/pastelint/blob/main/QA_CHECKLIST.md">QA checklist →</a></article>
+<article><h3>Keep a public record</h3>
+<p>Record practical findings, limitations and outside research in the Journal rather than letting implementation choices disappear.</p>
+<a href="text-preparation-journal.html">Read the Journal →</a></article>
+</div></section>
+<section class="btb-section" aria-labelledby="next-title"><div class="btb-section-head"><h2 id="next-title">The work continues.</h2>
+<div><p>PasteLint is an evolving, browser-first project. Explore the tools, inspect the source, or follow the Journal for what we learn along the way.</p>
+<p class="btb-footlink"><a href="https://github.com/GuyT1225/pastelint">Source on GitHub →</a> &nbsp; <a href="about.html">About the project →</a></p></div></div></section>
+</main>
+<footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-brand">PasteLint, browser-based text preparation tools.</p>
+      <p class="footer-note">No login. No text upload. Text preparation runs in your browser.</p>
+      <p><a href="index.html">Clean</a> | <a href="text-preparation-journal.html">Journal</a> | <a href="about.html">About</a> | <a href="privacy.html">Privacy</a> | <a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>
