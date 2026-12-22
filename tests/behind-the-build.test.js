@@ -26,7 +26,8 @@ test("Overview respects privacy, stage boundaries and existing research authorit
   }
   assert.match(page, /Concept Illustration · Does not execute PasteLint/);
   assert.match(page, /not claims about the architecture currently running PasteLint/);
-  assert.equal((page.match(/class="btb-state"/g) || []).length, 4);
+  const research = JSON.parse(read("data/behind-the-build-research.json"));
+  assert.equal((page.match(/class="btb-state"/g) || []).length, research.entries.length);
   for (const id of ["exploring", "journal-influences-title"]) {
     const source = id === "exploring" ? page : read("text-preparation-journal.html");
     assert.ok(source.includes(`id="${id}"`), id);
