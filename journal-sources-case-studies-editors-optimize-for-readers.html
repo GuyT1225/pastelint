@@ -36,14 +36,30 @@
   }
   </script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Text Preparation Journal", "item": "https://guyt1225.github.io/pastelint/text-preparation-journal.html" },
-      { "@type": "ListItem", "position": 2, "name": "Editors Optimize for Readers. Humanizers Optimize for Detectors.", "item": "https://guyt1225.github.io/pastelint/journal-sources-case-studies-editors-optimize-for-readers.html" }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "PasteLint",
+      "item": "https://guyt1225.github.io/pastelint/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Text Preparation Journal",
+      "item": "https://guyt1225.github.io/pastelint/text-preparation-journal.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Editors Optimize for Readers. Humanizers Optimize for Detectors.",
+      "item": "https://guyt1225.github.io/pastelint/journal-sources-case-studies-editors-optimize-for-readers.html"
+    }
+  ]
+}
   </script>
 
   <link rel="stylesheet" href="css/styles.css" />
@@ -56,11 +72,13 @@
 <body class="journal-surface journal-track--sources-case-studies sources-case-studies-article">
   <header class="site-header">
     <a class="brand-link" href="index.html">PasteLint</a>
-    <nav class="tool-nav" aria-label="Tool navigation">
+    <nav class="tool-nav" aria-label="Main navigation">
       <a href="index.html">Clean</a>
       <a href="second-draft.html">SecondDraft</a>
       <a href="SSML_builder.html">SSML Builder</a>
       <a class="tool-nav-journal" href="text-preparation-journal.html" aria-current="page">Journal</a>
+      <a href="behind-the-build.html">Behind the Build</a>
+      <a href="about.html">About</a>
     </nav>
     <nav class="theme-switcher" aria-label="Theme selector">
       <button class="theme-btn active" type="button" data-theme-choice="light">Light</button>
@@ -71,8 +89,12 @@
 
   <main class="journal-page journal-article">
     <article class="journal-shell">
-      <nav aria-label="Breadcrumb">
-        <a class="journal-backlink" href="text-preparation-journal.html">&larr; Back to Text Preparation Journal</a>
+      <nav class="journal-breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">PasteLint</a></li>
+          <li><a href="text-preparation-journal.html">Text Preparation Journal</a></li>
+          <li aria-current="page">Editors Optimize for Readers. Humanizers Optimize for Detectors.</li>
+        </ol>
       </nav>
 
       <header class="sources-hero">

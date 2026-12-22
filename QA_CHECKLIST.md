@@ -28,6 +28,15 @@ Current automated coverage includes:
 
 Automated checks protect exact fixtures and invariants. They do not replace browser checks for rendering, focus, clipboard permissions, themes, responsive layout, or assistive status announcements.
 
+## Public navigation and links
+
+Run `node scripts/validate-links.mjs` from the project root (also included in `node --test`).
+It checks sitemap files and canonical URLs, shared navigation, Journal breadcrumb
+paths and structured data, local link targets, and HTML fragment IDs. It does not
+fetch external sites or validate non-HTML fragment anchors. Before publishing a
+navigation change, also confirm the public pages, external references, and
+desktop/mobile navigation in a browser when available.
+
 ## Counters
 
 - [ ] Input chars update live

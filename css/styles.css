@@ -195,7 +195,7 @@ select {
 
 .site-header {
   display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
   gap: 1rem;
   padding: 1rem 0 0.5rem;
@@ -212,6 +212,8 @@ select {
   justify-self: center;
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 0.85rem;
   font-size: 0.86rem;
 }
@@ -5609,6 +5611,8 @@ body.task-landing-page > .hero > * {
     justify-items: start;
   }
 
+  .tool-nav { justify-content: flex-start; }
+
   .brand-link,
   .tool-nav,
   .theme-switcher {
@@ -6924,3 +6928,27 @@ body.journal-surface .knowledge-sources a {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Journal breadcrumb: visible trail matches the structured page hierarchy. */
+.journal-breadcrumb {
+  color: var(--journal-muted, var(--muted));
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+.journal-breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.55rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.journal-breadcrumb li + li::before {
+  content: "/";
+  margin-inline-end: 0.55rem;
+  opacity: 0.65;
+}
+.journal-breadcrumb a { color: inherit; text-underline-offset: 0.2em; }
+.journal-breadcrumb a:hover, .journal-breadcrumb a:focus-visible { color: var(--text); }
+.journal-breadcrumb [aria-current="page"] { color: var(--journal-ink, var(--text)); }
