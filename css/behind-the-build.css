@@ -5,11 +5,9 @@
   margin-inline: auto;
 }
 .btb-surface .site-header {
-  grid-template-columns: auto minmax(0, 1fr) auto;
   border-bottom: 1px solid var(--border);
   padding-bottom: 1rem;
 }
-.btb-surface .tool-nav { flex-wrap: wrap; justify-content: center; }
 .btb-page :is(h1,h2,h3,p,figure) { margin: 0; }
 .btb-page :is(h1,h2) {
   font-family: "Newsreader", Georgia, serif;
@@ -84,8 +82,6 @@
 .btb-skip { position: absolute; left: -10000px; }
 .btb-skip:focus { position: fixed; left: 12px; top: 12px; color: var(--text); background: var(--panel); padding: 10px; z-index: 10; }
 @media (max-width: 850px) {
-  .btb-surface .site-header { grid-template-columns: 1fr; justify-items: start; }
-  .btb-surface .tool-nav { justify-content: flex-start; justify-self: start; }
   .btb-surface .theme-switcher { justify-self: start; }
   .btb-hero { grid-template-columns: 1fr; gap: 1.75rem; }
   .btb-specimen { max-width: 38rem; }

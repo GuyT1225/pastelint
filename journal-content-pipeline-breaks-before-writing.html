@@ -34,17 +34,45 @@
   <script defer src="js/analytics-event-dispatcher.js"></script>
   <script defer src="js/analytics-operation-instrumentation.js"></script>
   <script defer src="js/analytics-browser-bootstrap.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "PasteLint",
+      "item": "https://guyt1225.github.io/pastelint/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Text Preparation Journal",
+      "item": "https://guyt1225.github.io/pastelint/text-preparation-journal.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "The Content Pipeline Breaks Before the Writing Does",
+      "item": "https://guyt1225.github.io/pastelint/journal-content-pipeline-breaks-before-writing.html"
+    }
+  ]
+}
+  </script>
 </head>
 
 <body class="journal-surface">
   <header class="site-header">
     <a class="brand-link" href="index.html">PasteLint</a>
 
-    <nav class="tool-nav" aria-label="Tool navigation">
+    <nav class="tool-nav" aria-label="Main navigation">
       <a href="index.html">Clean</a>
       <a href="second-draft.html">SecondDraft</a>
       <a href="SSML_builder.html">SSML Builder</a>
       <a class="tool-nav-journal" href="text-preparation-journal.html" aria-current="page">Journal</a>
+      <a href="behind-the-build.html">Behind the Build</a>
+      <a href="about.html">About</a>
     </nav>
 
     <nav class="theme-switcher" aria-label="Theme selector">
@@ -56,7 +84,13 @@
 
   <main class="journal-page journal-article">
     <article class="journal-shell">
-      <a class="journal-backlink" href="text-preparation-journal.html">&larr; Back to Text Preparation Journal</a>
+      <nav class="journal-breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">PasteLint</a></li>
+          <li><a href="text-preparation-journal.html">Text Preparation Journal</a></li>
+          <li aria-current="page">The Content Pipeline Breaks Before the Writing Does</li>
+        </ol>
+      </nav>
 
       <section class="fieldnote-hero">
         <div class="fieldnote-hero-copy">
